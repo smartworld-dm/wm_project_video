@@ -9,10 +9,10 @@
     "README.md"
   ],
   "scripts": {
-    "dev": "webpack && node example/index.js",
-    "start": "node example/index.js",
-    "build": "cross-env NODE_ENV=production webpack",
-    "build:dev": "webpack",
+    "dev": "node init && webpack && node example/index.js",
+    "start": "node init && node example/index.js",
+    "build": "node init && cross-env NODE_ENV=production webpack",
+    "build:dev": "node init && webpack",
     "lint": "eslint .",
     "lint-fix": "eslint . --fix",
     "test": "echo \"Error: no test specified\" && exit 1"
